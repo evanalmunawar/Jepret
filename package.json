@@ -1,0 +1,13 @@
+{
+  "name": "jepret",
+  "version": "0.1.0",
+  "description": "Render HTML, folder, atau URL menjadi gambar dan PDF",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "jepret": "bin/jepret.js" },
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "playwright": "1.63.0" }
+}
